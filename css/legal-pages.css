@@ -1,0 +1,156 @@
+/* Legal / policy pages */
+body.legal-page {
+    padding-top: 0;
+}
+
+.legal-page header {
+    position: sticky !important;
+}
+
+.policy-section {
+    padding: 50px 0 70px;
+}
+
+.policy-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.policy-header h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    background: linear-gradient(135deg, #DC2626, #FCA311);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 16px;
+}
+
+.policy-header p {
+    font-size: 1.1rem;
+    color: rgba(250, 250, 250, 0.8);
+    max-width: 620px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.policy-content {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 24px;
+}
+
+.policy-content h2 {
+    color: #FCA311;
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+}
+
+.policy-content h3 {
+    color: #DC2626;
+    font-size: 1.2rem;
+    margin: 20px 0 12px;
+}
+
+.policy-content p,
+.policy-content li {
+    color: rgba(250, 250, 250, 0.9);
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.policy-content ul {
+    padding-left: 1.4rem;
+    margin: 12px 0;
+}
+
+.highlight-box {
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.1), rgba(252, 163, 17, 0.1));
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 18px 0;
+}
+
+.legal-page .contact-info {
+    background: rgba(220, 38, 38, 0.1);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 24px 0;
+    text-align: center;
+}
+
+.legal-page .contact-info h3 {
+    color: #FCA311;
+    margin-bottom: 12px;
+}
+
+.legal-page .contact-info a {
+    color: #FCA311;
+}
+
+.legal-page footer {
+    background: rgba(26, 11, 11, 0.95);
+    padding: 28px 0;
+    text-align: center;
+    border-top: 1px solid rgba(220, 38, 38, 0.25);
+}
+
+.legal-page footer p {
+    color: rgba(250, 250, 250, 0.75);
+    font-size: 0.9rem;
+}
+
+.legal-page footer a {
+    color: #FCA311;
+    text-decoration: none;
+}
+
+.legal-page footer,
+.legal-page .site-footer {
+    background: linear-gradient(135deg, #1A0B0B, #0a0505);
+    padding: 40px 0 28px;
+    border-top: 1px solid rgba(220, 38, 38, 0.2);
+}
+
+.legal-page .site-footer .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 28px;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.legal-page .site-footer .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(220, 38, 38, 0.15);
+}
+
+@media (max-width: 768px) {
+    .policy-section {
+        padding: 36px 0 48px;
+    }
+
+    .policy-header h1 {
+        font-size: clamp(1.6rem, 5vw, 2.4rem);
+    }
+
+    .policy-content {
+        padding: 22px 16px;
+        border-radius: 14px;
+    }
+
+    .policy-content h2 {
+        font-size: 1.35rem;
+    }
+
+    .legal-page .site-footer .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+

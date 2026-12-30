@@ -1,0 +1,21 @@
+{
+    "name": "Sneha Oswal — Pune Escorts",
+    "short_name": "Sneha Oswal",
+    "description": "Verified Pune escorts & call girls. Discreet booking since 2020.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#1A0B0B",
+    "theme_color": "#1A0B0B",
+    "orientation": "portrait-primary",
+    "categories": ["lifestyle"],
+    "lang": "en",
+    "dir": "ltr",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

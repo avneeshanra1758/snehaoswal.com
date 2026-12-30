@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snehaoswal.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Block non-content assets from indexing
+Disallow: /sw.js
+Disallow: /manifest.json
+Disallow: /js/
+Disallow: /partials/
+
+# Allow legal and content pages
+Allow: /*.html
+Allow: /blog/
+Allow: /css/
+Allow: /images/
+Allow: /sitemap.xml
+Allow: /robots.txt
